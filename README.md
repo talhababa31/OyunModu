@@ -1,4 +1,8 @@
-<p align="center"><img src="assets/logo.png" width="128" alt="Oyun Modu logosu"></p>
+<p align="center">
+  <img src="./assets/banner.png" alt="Oyun Modu Banner" width="100%" />
+</p>
+
+# Oyun Modu
 
 # Oyun Modu
 
