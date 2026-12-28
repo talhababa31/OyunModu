@@ -1,52 +1,71 @@
-<p align="center">
-  <img src="./src/banner.png" alt="Oyun Modu Banner" width="100%" />
-</p>
-# Oyun Modu
+<div align="center">
 
-Windows 11 için küçük, kurulumsuz oyun modu aracı. Saf C ve Win32 ile yazıldı.
+<img src="./src/banner.png" alt="Oyun Modu Banner" width="100%" />
 
-*A tiny portable game-mode tool for Windows 11 (Turkish UI).*
+# ⚡ OYUN MODU `v1.0.0`
 
-## Özellikler
+**Windows 11 için saf C & Win32 ile yazılmış kurulumsuz, hafif oyun modu aracı.**  
+*A tiny portable game-mode utility for Windows 11 (Turkish UI).*
 
-- Gezgini (explorer.exe) geçici kapatır
-- Aramayı ve indekslemeyi durdurur
-- OneDrive, Widget ve Telefon Bağlantısı'nı sonlandırır
-- Yüksek performans güç planına geçer
-- Windows Update, BITS, Teslim İyileştirme ve SysMain'i geçici durdurur
-- İsteğe bağlı agresif mod (varsayılan kapalı)
-- Anlık RAM kullanımı
-- **Ctrl+Alt+G** ile her şeyi geri açar
+[![Release](https://img.shields.io/badge/release-v1.0.0-7c3aed?style=for-the-badge)](../../releases)
+[![Language](https://img.shields.io/badge/stack-C%20%7C%20Win32-581c87?style=for-the-badge)](#-derleme)
+[![Platform](https://img.shields.io/badge/OS-Windows%2011-3b0764?style=for-the-badge)](#uyarılar)
+[![License](https://img.shields.io/badge/license-MIT-a855f7?style=for-the-badge)](#-lisans)
 
-## Kullanım
+[Hızlı Başlangıç](#-kullanım) • [Özellikler](#-özellikler) • [HizmetKapat](#-hizmetkapat-ek-araç) • [Uyarılar](#-uyarılar) • [Derleme](#-derleme)
 
-1. [Releases](../../releases) sayfasından `OyunModu.exe` indirin.
-2. Çalıştırın ve yönetici iznini onaylayın.
-3. Oyun başlatıcınızı açın, **Oyun modunu başlat**'a basın.
-4. Oyuna Alt+Tab ile geçin. Bitince Ctrl+Alt+G.
+</div>
 
-## Uyarılar
+---
 
-- **Agresif mod** tarayıcıları, Teams, Copilot ve WebView2 süreçlerini zorla kapatır. Kaydedilmemiş veriler kaybolur.
-- Masaüstü geri gelmezse: Ctrl+Shift+Esc > Yeni görev çalıştır > `explorer.exe`
-- FPS artışı garanti edilmez. Etki donanıma ve arka plandaki yüke bağlıdır.
-- Exe imzasızdır, SmartScreen uyarı verebilir.
-- Henüz farklı bilgisayarlarda kapsamlı test edilmedi. Risk size aittir.
+## 💜 Özellikler
 
-## HizmetKapat (ek araç)
+| Kategori | Davranış | Detay |
+| :--- | :--- | :--- |
+| **Kabuk** | Geçici durdurma | `explorer.exe` kapatılır, oyun bitince geri gelir |
+| **Arama & İndeks** | Geçici durdurma | Arama ve indeksleme servisleri askıya alınır |
+| **Arka Plan Uçları** | Sonlandırma | OneDrive, Widget ve Telefon Bağlantısı kapatılır |
+| **Güç Profili** | Yüksek Performans | Oyun süresince maksimum güç planına geçer |
+| **Sistem Servisleri** | Geçici durdurma | Windows Update, BITS, Teslim İyileştirme ve SysMain |
+| **Telemetri & RAM** | Canlı izleme | Anlık RAM kullanımı takibi |
+| **Agresif Mod** | Opsiyonel (Kapalı) | Tarayıcı, Teams, Copilot ve WebView2 zorla kapatılır |
+| **Acil / Çıkış** | Tek kısayol | **`Ctrl + Alt + G`** ile her şey geri açılır |
 
-Gereksiz sayılan hizmetleri **kalıcı olarak** devre dışı bırakan konsol aracı. Yazdırma, Xbox, konum, arama indeksi, ağ paylaşımı, tanılama gibi özellikler çalışmaz. Önce geri yükleme noktası oluşturun. Eski başlangıç ayarları `%ProgramData%\servis_yedek.txt` dosyasına kaydedilir; menüden **2** ile geri alınır (ardından yeniden başlatın).
+---
 
-## Derleme
+## 🚀 Kullanım
 
-MinGW-w64 gerekir:
+1. [Releases](../../releases) sayfasından **`OyunModu.exe`** dosyasını indir.
+2. Çalıştır ve **Yönetici (UAC)** iznini onayla.
+3. Oyun başlatıcını aç, **Oyun modunu başlat** butonuna bas.
+4. `Alt + Tab` ile oyuna geç; oturum bitince **`Ctrl + Alt + G`** ile sistemi eski haline döndür.
+
+---
+
+## 🛡️ HizmetKapat (Ek Araç)
+
+Gereksiz sayılan servisleri **kalıcı olarak** devre dışı bırakan konsol aracıdır.
+
+* **Etkilenen alanlar:** Yazdırma, Xbox, konum, arama indeksi, ağ paylaşımı, tanılama.
+* **Ön koşul:** İşlem öncesi mutlaka **Sistem Geri Yükleme Noktası** oluştur.
+* **Yedek & Geri Alma:** Eski başlangıç değerleri `%ProgramData%\servis_yedek.txt` dosyasına yazılır; menüden **`2`** tuşlayıp yeniden başlatarak geri alabilirsin.
+
+---
+
+## ⚠️ Uyarılar
+
+> [!CAUTION]
+> **Agresif mod** tarayıcı, Teams, Copilot ve WebView2 süreçlerini zorla sonlandırır; kaydedilmemiş veriler kaybolur.
+
+* **Masaüstü gelmezse:** `Ctrl + Shift + Esc` → *Yeni görev çalıştır* → `explorer.exe`
+* **Performans notu:** FPS artışı garanti edilmez; etki donanım ve arka plan yüküne bağlıdır.
+* **İmza & Test:** İmzasızdır (SmartScreen uyarısı verebilir) ve farklı sistemlerde kapsamlı test edilmemiştir; sorumluluk kullanıcıya aittir.
+
+---
+
+## 🛠️ Derleme
+
+**MinGW-w64** gerekir:
 
 ```sh
 sh build.sh
-```
-
-Çıktılar `dist/` klasörüne gelir.
-
-## Lisans
-
-MIT. Windows, Microsoft'un ticari markasıdır; bu proje Microsoft ile bağlantılı değildir.
