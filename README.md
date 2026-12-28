@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Oyun Modu Banner" width="100%" />
+  <img src="./src/banner.png" alt="Oyun Modu Banner" width="100%" />
 </p>
 # Oyun Modu
 
