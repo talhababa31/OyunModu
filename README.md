@@ -1,9 +1,6 @@
 <p align="center">
   <img src="./assets/banner.png" alt="Oyun Modu Banner" width="100%" />
 </p>
-
-# Oyun Modu
-
 # Oyun Modu
 
 Windows 11 için küçük, kurulumsuz oyun modu aracı. Saf C ve Win32 ile yazıldı.
